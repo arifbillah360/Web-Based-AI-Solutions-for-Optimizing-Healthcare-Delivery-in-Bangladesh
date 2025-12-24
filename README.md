@@ -169,8 +169,8 @@ $dbname = "medical";
 After installing the database, you can login with these default accounts:
 
 **Admin Account:**
-- Email: `admin@edoc.com`
-- Password: `123`
+- Email: `contact@arifbillah.com`
+- Password: `Green2025@!`
 
 **Doctor Account:**
 - Email: `doctor@edoc.com`
